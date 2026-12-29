@@ -4,6 +4,10 @@ A dark Omarchy theme. Warm charcoal, a dusty rose night and one mint light.
 
 ![A black church with lit windows under a rose sky, with a small Terminal Delight window, the palette card and a system monitor in charcoal and mint](preview.png)
 
+![A huge shadow crosses the red sky behind the church](https://raw.githubusercontent.com/parker-brown-family/omarchy-haunter-theme/ad777968b9435507b0091633b3e2c0db2d7dd35f/film-1.webp)
+
+The black church opens with this film: somebody walks past the candle, and the shadow crosses the sky.
+
 ## Install
 
 ```
