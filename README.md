@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. Warm charcoal, a dusty rose night and one mint light.
 
-![A black church with lit windows under a rose sky, with a code file, a file list and a system monitor in charcoal and mint](preview.png)
+![A black church with lit windows under a rose sky, with the palette card and a small system monitor in charcoal and mint](preview.png)
 
 ## Install
 
