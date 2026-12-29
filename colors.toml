@@ -1,0 +1,35 @@
+# Haunter: Warm charcoal, a dusty rose night and one mint light.
+mode = "dark"
+
+accent             = "#7FE3B6"   # (12.10:1)
+selection          = "#4A2A2B"
+muted              = "#82605E"   # (3.38:1)
+
+background         = "#181011"
+dark_background    = "#1D1416"
+darker_background  = "#100A0B"
+lighter_background = "#2C1D1F"
+
+foreground         = "#E6DED6"   # (14.08:1)
+dark_foreground    = "#B09C92"   # (7.15:1)
+light_foreground   = "#F0EAE3"   # (15.68:1)
+bright_foreground  = "#FFF6EC"   # (17.52:1)
+
+red                = "#EA7068"   # (6.26:1)
+orange             = "#E89472"   # (7.95:1)
+yellow             = "#E4C48C"   # (11.22:1)
+green              = "#7FE3B6"   # (12.10:1)
+cyan               = "#82CFC6"   # (10.43:1)
+blue               = "#9DAEC4"   # (8.28:1)
+magenta            = "#E48AA2"   # (7.54:1)
+brown              = "#7C5846"
+
+bright_red         = "#FA988E"   # (8.87:1)
+bright_yellow      = "#F4DCAE"   # (14.00:1)
+bright_green       = "#AAF6D3"   # (15.01:1)
+bright_cyan        = "#ACE8E0"   # (13.71:1)
+bright_blue        = "#C0CEE0"   # (11.73:1)
+bright_magenta     = "#F6B2C3"   # (10.77:1)
+
+hyprland_active_border   = "#7FE3B6"
+hyprland_inactive_border = "rgba(4A2A2Baa)"
